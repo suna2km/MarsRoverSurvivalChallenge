@@ -134,5 +134,5 @@ The program was tested through the menu with 21 test cases covering normal opera
 - Add automated tests
 
 ## Author
-Suna Aregay 
-[suna2km](#suna2km@github.com)
+**Suna Aregay**  
+GitHub: [@suna2km](https://github.com/suna2km)
