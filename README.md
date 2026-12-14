@@ -1,5 +1,14 @@
 # Mission: The Mars Rover Survival Challenge
-
+# <b>Table of Content</b>
+- [Program Overview](#program-overview)
+- [Features](#features)
+- [Data structures used](#data-structures-used)
+- [Using the program](#using-the-program)
+- [Mission Events](#mission-events)
+- [Complexity](#complexity)
+- [Testing](#testing)
+- [Author](#author)
+  
 # Program Overview
 A text-based control program for an autonomous Mars rover, written in Python. The rover explores areas, tracks its route, collects samples, queues up commands and emergencies, looks up fixes for problems, and makes its own decisions when conditions change. All of it is built on hand-written data structures, with no external libraries.
 
@@ -125,4 +134,5 @@ The program was tested through the menu with 21 test cases covering normal opera
 - Add automated tests
 
 ## Author
-Suna Aregay
+Suna Aregay 
+[suna2km](#suna2km@github.com)
