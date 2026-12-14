@@ -1,6 +1,6 @@
 # ============================================
 # Mars Rover Survival Challenge
-# Final Data Structures Project
+# Data Structures Project
 # Programmer: Suna Aregay
 # Date: 11/29/2026
 # ============================================
